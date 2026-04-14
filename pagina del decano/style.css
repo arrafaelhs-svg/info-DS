@@ -1,0 +1,233 @@
+
+*{
+border: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+/*estilos globales*/
+
+body{
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+background-color: #f4f4f4;
+
+
+}
+
+img{
+    display: block;
+    max-width: 100%;
+}
+
+
+.nombre-sitio{
+
+margin: 0;
+nav-down: 0;
+}
+
+a{
+text-decoration: none;
+color: black ;
+transition: 0.3s ease;
+}
+/*----------------------------------------barra de navegación------------------------------------------*/
+.header-flex{
+color: #fff;
+padding: 25px;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 10px;
+flex-wrap: wrap;
+background: linear-gradient(90deg,rgba(9, 18, 112, 1) 10%, rgba(76, 146, 189, 1) 81%);;
+width: 100%;
+
+}
+
+.logo{
+
+width: 90px;
+height: auto;
+
+}
+.nav-principal{
+background: linear-gradient(360deg,rgba(255, 203, 89, 1) 0%, rgba(255, 242, 3, 0.83) 100%);
+text-align: center;
+}
+
+.nav-principal a{
+padding: 7px ; 
+display: block;
+border-radius: 5px;
+}
+
+
+.nav-principal a:hover{
+background-color: rgba(9, 18, 112, 0.3);
+
+}
+
+.nav-principal ul{
+display: flex;
+flex-direction: row;
+justify-content: space-evenly;
+padding: 5px;
+border: 2px solid black;
+flex-wrap: nowrap;
+}
+
+.nav-principal li{
+margin: 0 7px 0 7px;
+color: white;
+list-style: none;
+}
+
+/*----------------------------------------imagen de fondo------------------------------------------*/
+
+.fondo{
+background-image: url(/img/estudiante.jpg);
+background-size: cover;
+background-position: center;
+background-attachment: fixed ;
+}
+
+.opacidad{
+background-color: #0030abaa; 
+}
+
+/*----------------------------------------descripcion de carrera------------------------------------------*/
+.titulo-seccion{
+color: rgb(4, 0, 255);
+margin-bottom: 10px;
+text-align: center;
+font-size: 1.5rem;
+}
+
+.contenedor-presentacion{
+width: 100%;
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+font-size: 18px;
+gap : 40px;
+width: 100%;
+}
+
+.presentacion-texto,
+.imagen{
+flex: 1;
+min-width: 400px;
+margin: 20px;
+
+}
+
+.presentacion-texto{
+border-radius: 10px;
+background-color: rgba(206, 206, 206, 0.821);
+padding: 15px;
+box-shadow: 0 6px 12px rgba(0, 0, 0, 0.7);
+}
+
+.presentacion-texto p{
+margin-bottom: 15px;
+text-align: justify;
+}
+
+.presentacion-texto a{
+border: 2px solid rgba(93, 93, 201, 0.753);
+border-radius: 20px;
+padding: 10px;
+margin-top: 10px;
+display: inline-block;
+width: 250px;
+}
+
+.presentacion-texto .boton-principal{
+color: rgb(255, 255, 255);
+background-color: rgb(38, 38, 126);
+text-align: center;
+}
+
+.boton-secundario{
+color:  rgb(38, 38, 126);
+text-align: center;
+
+}
+
+.imagen img{
+margin: 25px;
+border-radius: 10px;
+width: 95%;
+box-shadow: 0 6px 12px rgba(0, 0, 0, 0.7)
+}
+
+/*----------------------------------------perfil de estudiantes------------------------------------------*/
+
+#perfil{
+    text-align: left;
+
+}
+
+#perfil h2{
+text-align: center;
+color: white;
+}
+
+.perfil{
+display: flex;
+justify-content: center;
+gap: 25px;
+
+}
+
+.icono-cicular{
+margin: 10px;
+}
+
+
+#perfil-ingreso{
+    border-top: 6px solid rgb(0, 5, 104);
+    border-left: 3px solid rgb(0, 5, 104) ;
+    margin: 10px;
+    width: 500px;
+    border-radius: 10px;
+    background: linear-gradient(360deg,rgba(221, 221, 221, 0.6) 0%, rgba(255, 255, 255, 0.83) 100%);
+    padding: 10px;
+    
+}
+
+#perfil-ingreso h3{
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+#perfil-egreso{
+    padding: 10px;
+    border-top: 6px solid rgb(0, 5, 104);
+    border-left: 3px solid rgb(0, 5, 104) ;
+    margin: 10px;
+    width: 500px;
+    border-radius: 10px;
+    background: linear-gradient(360deg,rgba(221, 221, 221, 0.6) 0%, rgba(255, 255, 255, 0.83) 100%);
+}
+
+#perfil-egreso h3{
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+
+/*----------------------------------------tablas ------------------------------------------*/
+
+table{
+width: 75%;
+border: 2px solid black;
+}
+
+table th,td{
+    border: 2px solid black  ;
+}
+
+
+
